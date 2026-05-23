@@ -1,0 +1,65 @@
+,match_number,match_date,team1,team2,toss_winner,toss_decision,match_winner,win_by_runs,win_by_wickets,player_of_match
+0,1.0,2024-11-30,Biratnagar Kings,Janakpur Bolts,Janakpur Bolts,field,Janakpur Bolts,0,8,BKEL Milantha
+1,2.0,2024-12-02,Kathmandu Gurkhas,Chitwan Rhinos,Chitwan Rhinos,field,Chitwan Rhinos,0,5,Sohail Tanvir
+2,3.0,2024-12-02,Karnali Yaks,Janakpur Bolts,Karnali Yaks,bat,Janakpur Bolts,0,8,AK Sah
+3,4.0,2024-12-03,Sudur Paschim Royals,Biratnagar Kings,Biratnagar Kings,field,Sudur Paschim Royals,90,0,DS Airee
+4,5.0,2024-12-03,Chitwan Rhinos,Pokhara Avengers,Pokhara Avengers,field,Chitwan Rhinos,87,0,R Dhakal
+5,6.0,2024-12-04,Karnali Yaks,Kathmandu Gurkhas,Kathmandu Gurkhas,field,Kathmandu Gurkhas,0,3,S Maharjan
+6,7.0,2024-12-04,Lumbini Lions,Biratnagar Kings,Biratnagar Kings,field,Biratnagar Kings,0,2,Lokesh Bam
+7,8.0,2024-12-05,Pokhara Avengers,Janakpur Bolts,Janakpur Bolts,field,Janakpur Bolts,0,7,JDS Neesham
+8,9.0,2024-12-05,Sudur Paschim Royals,Kathmandu Gurkhas,Kathmandu Gurkhas,field,Sudur Paschim Royals,73,0,N Saud
+9,10.0,2024-12-06,Chitwan Rhinos,Karnali Yaks,Karnali Yaks,field,Karnali Yaks,0,6,BP Sharma
+10,11.0,2024-12-06,Lumbini Lions,Pokhara Avengers,Lumbini Lions,bat,Pokhara Avengers,0,10,AGS Gous
+11,12.0,2024-12-07,Sudur Paschim Royals,Lumbini Lions,Lumbini Lions,field,Sudur Paschim Royals,45,0,SA Zaib
+12,13.0,2024-12-07,Karnali Yaks,Biratnagar Kings,Biratnagar Kings,field,Karnali Yaks,7,0,WG Bosisto
+13,14.0,2024-12-08,Janakpur Bolts,Lumbini Lions,Lumbini Lions,field,Janakpur Bolts,1,0,H Thaker
+14,15.0,2024-12-08,Chitwan Rhinos,Sudur Paschim Royals,Chitwan Rhinos,bat,Chitwan Rhinos,33,0,Hassan Eisakhil
+15,17.0,2024-12-10,Pokhara Avengers,Karnali Yaks,Pokhara Avengers,bat,Karnali Yaks,0,7,WG Bosisto
+16,16.0,2024-12-10,Lumbini Lions,Chitwan Rhinos,Chitwan Rhinos,field,Lumbini Lions,33,0,RK Paudel
+17,18.0,2024-12-11,Sudur Paschim Royals,Janakpur Bolts,Janakpur Bolts,field,Sudur Paschim Royals,72,0,I Pandey
+18,19.0,2024-12-11,Kathmandu Gurkhas,Lumbini Lions,Kathmandu Gurkhas,bat,Kathmandu Gurkhas,18,0,Karan KC
+19,20.0,2024-12-12,Biratnagar Kings,Pokhara Avengers,Biratnagar Kings,bat,,0,0,RA Reifer
+20,21.0,2024-12-12,Kathmandu Gurkhas,Janakpur Bolts,Kathmandu Gurkhas,bat,Janakpur Bolts,0,5,LN Rajbanshi
+21,22.0,2024-12-13,Karnali Yaks,Lumbini Lions,Lumbini Lions,field,Karnali Yaks,5,0,WG Bosisto
+22,23.0,2024-12-13,Biratnagar Kings,Chitwan Rhinos,Biratnagar Kings,bat,Biratnagar Kings,51,0,Basir Ahamad
+23,24.0,2024-12-14,Pokhara Avengers,Kathmandu Gurkhas,Kathmandu Gurkhas,field,Kathmandu Gurkhas,0,6,SS Eskinazi
+24,25.0,2024-12-14,Chitwan Rhinos,Janakpur Bolts,Chitwan Rhinos,bat,Chitwan Rhinos,32,0,Kushal Malla
+25,26.0,2024-12-15,Biratnagar Kings,Kathmandu Gurkhas,Kathmandu Gurkhas,field,Kathmandu Gurkhas,0,1,D Kandel
+26,27.0,2024-12-15,Sudur Paschim Royals,Pokhara Avengers,Pokhara Avengers,field,Sudur Paschim Royals,5,0,SC Kuggeleijn
+27,28.0,2024-12-16,Karnali Yaks,Sudur Paschim Royals,Sudur Paschim Royals,field,Sudur Paschim Royals,0,6,DS Airee
+28,,2024-12-18,Karnali Yaks,Chitwan Rhinos,Chitwan Rhinos,field,Karnali Yaks,21,0,CAK Walton
+29,,2024-12-18,Janakpur Bolts,Sudur Paschim Royals,Janakpur Bolts,bat,Sudur Paschim Royals,0,8,B Bhandari
+30,,2024-12-19,Karnali Yaks,Janakpur Bolts,Janakpur Bolts,field,Janakpur Bolts,0,2,JDS Neesham
+31,,2024-12-21,Sudur Paschim Royals,Janakpur Bolts,Sudur Paschim Royals,bat,Janakpur Bolts,0,5,BKEL Milantha
+32,1.0,2025-11-17,Janakpur Bolts,Kathmandu Gorkhas,Kathmandu Gorkhas,field,Kathmandu Gorkhas,0,5,Milind Kumar
+33,2.0,2025-11-18,Karnali Yaks,Chitwan Rhinos,Chitwan Rhinos,field,Chitwan Rhinos,0,4,RS Bopara
+34,3.0,2025-11-18,Biratnagar Kings,Pokhara Avengers,Pokhara Avengers,field,Biratnagar Kings,53,0,Lokesh Bam
+35,4.0,2025-11-19,Sudur Paschim Royals,Kathmandu Gorkhas,Kathmandu Gorkhas,field,Sudur Paschim Royals,29,0,Harmeet Singh
+36,5.0,2025-11-20,Chitwan Rhinos,Lumbini Lions,Lumbini Lions,field,Lumbini Lions,0,6,R Trumpelmann
+37,6.0,2025-11-21,Sudur Paschim Royals,Pokhara Avengers,Pokhara Avengers,field,Sudur Paschim Royals,18,0,J Brown
+38,7.0,2025-11-22,Lumbini Lions,Karnali Yaks,Karnali Yaks,field,Karnali Yaks,0,9,MRJ Watt
+39,8.0,2025-11-22,Kathmandu Gorkhas,Biratnagar Kings,Biratnagar Kings,field,Biratnagar Kings,0,5,M de Lange
+40,9.0,2025-11-24,Biratnagar Kings,Janakpur Bolts,Janakpur Bolts,field,Biratnagar Kings,9,0,S Lamichhane
+41,10.0,2025-11-24,Sudur Paschim Royals,Karnali Yaks,Karnali Yaks,field,Sudur Paschim Royals,45,0,DS Airee
+42,11.0,2025-11-25,Kathmandu Gorkhas,Lumbini Lions,Lumbini Lions,field,Kathmandu Gorkhas,22,0,Karan KC
+43,12.0,2025-11-26,Chitwan Rhinos,Biratnagar Kings,Biratnagar Kings,field,Chitwan Rhinos,48,0,R Kumar
+44,13.0,2025-11-27,Lumbini Lions,Sudur Paschim Royals,Sudur Paschim Royals,field,Sudur Paschim Royals,0,7,B Bhandari
+45,14.0,2025-11-27,Pokhara Avengers,Janakpur Bolts,Pokhara Avengers,bat,Pokhara Avengers,25,0,SL Verma
+46,16.0,2025-11-28,Karnali Yaks,Biratnagar Kings,Karnali Yaks,bat,Biratnagar Kings,0,3,Basir Ahamad
+47,15.0,2025-11-28,Kathmandu Gorkhas,Chitwan Rhinos,Chitwan Rhinos,field,Kathmandu Gorkhas,53,0,JA Simpson
+48,17.0,2025-11-29,Pokhara Avengers,Lumbini Lions,Lumbini Lions,field,Lumbini Lions,0,3,RK Paudel
+49,18.0,2025-11-29,Janakpur Bolts,Sudur Paschim Royals,Janakpur Bolts,bat,Sudur Paschim Royals,0,6,I Pandey
+50,19.0,2025-11-30,Karnali Yaks,Kathmandu Gorkhas,Karnali Yaks,bat,Kathmandu Gorkhas,0,5,MG Erasmus
+51,20.0,2025-12-02,Chitwan Rhinos,Janakpur Bolts,Chitwan Rhinos,bat,Janakpur Bolts,0,6,AK Sah
+52,21.0,2025-12-02,Pokhara Avengers,Karnali Yaks,Karnali Yaks,field,Pokhara Avengers,34,0,AM Rossington
+53,22.0,2025-12-03,Biratnagar Kings,Lumbini Lions,Lumbini Lions,field,Lumbini Lions,0,5,S Malla
+54,24.0,2025-12-04,Sudur Paschim Royals,Chitwan Rhinos,Chitwan Rhinos,field,Sudur Paschim Royals,49,0,CA Lynn
+55,23.0,2025-12-04,Kathmandu Gorkhas,Pokhara Avengers,Pokhara Avengers,field,Kathmandu Gorkhas,13,0,B Sharki
+56,25.0,2025-12-05,Janakpur Bolts,Lumbini Lions,Janakpur Bolts,bat,Lumbini Lions,0,4,RK Paudel
+57,26.0,2025-12-06,Sudur Paschim Royals,Biratnagar Kings,Biratnagar Kings,field,Biratnagar Kings,0,6,F du Plessis
+58,27.0,2025-12-06,Chitwan Rhinos,Pokhara Avengers,Chitwan Rhinos,bat,Pokhara Avengers,0,8,AM Rossington
+59,28.0,2025-12-07,Karnali Yaks,Janakpur Bolts,Janakpur Bolts,field,Karnali Yaks,3,0,WG Bosisto
+60,,2025-12-09,Sudur Paschim Royals,Biratnagar Kings,Biratnagar Kings,field,Sudur Paschim Royals,77,0,B Bhandari
+61,,2025-12-10,Kathmandu Gorkhas,Lumbini Lions,Kathmandu Gorkhas,bat,Lumbini Lions,0,4,S Malla
+62,,2025-12-11,Lumbini Lions,Biratnagar Kings,Biratnagar Kings,field,Lumbini Lions,40,0,TR Bhandari
+63,,2025-12-13,Sudur Paschim Royals,Lumbini Lions,Sudur Paschim Royals,bat,Lumbini Lions,0,6,R Trumpelmann
